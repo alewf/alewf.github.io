@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Let's Get to Know You</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+  background: #f3f1f8;
+  color: #292638;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #514477;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 35px;
+  line-height: 1.5;
+}
+
+.question {
+  margin-bottom: 25px;
+}
+
+label, .question-title {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd8e8;
+  border-radius: 9px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.option {
+  display: block;
+  margin: 10px 0;
+  font-weight: normal;
+}
+
+.option input {
+  margin-right: 9px;
+  accent-color: #7663a6;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #7663a6;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #62508f;
+}
+
+.footer {
+  text-align: center;
+  color: #999;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Let's Get to Know You ♡</h1>
+
+<p class="subtitle">
+A little questionnaire to learn more about you.
+Answer honestly and have fun!
+</p>
+
+<!-- Replace YOUR_EMAIL with your email address -->
+<form action="https://formsubmit.co/alison.e.flint@gmail.com"
+method="POST">
+
+<input type="hidden" name="_subject"
+value="New Personal Questionnaire Response">
+
+<input type="hidden" name="_captcha"
+value="true">
+
+<input type="hidden" name="_template"
+value="table">
+
+<div class="question">
+<label>1. What should we call you?</label>
+<input type="text" name="Name" required>
+</div>
+
+<div class="question">
+<label>2. How old are you?</label>
+<input type="number" name="Age" min="1" required>
+</div>
+
+<div class="question">
+<label>3. Where are you from?</label>
+<input type="text" name="Location">
+</div>
+
+<div class="question">
+<p class="question-title">4. How would you describe your personality?</p>
+
+<label class="option">
+<input type="radio" name="Personality" value="Introverted" required>
+Introverted
+</label>
+
+<label class="option">
+<input type="radio" name="Personality" value="Extroverted">
+Extroverted
+</label>
+
+<label class="option">
+<input type="radio" name="Personality" value="Both">
+A little of both
+</label>
+
+<label class="option">
+<input type="radio" name="Personality" value="Depends">
+It depends
+</label>
+</div>
+
+<div class="question">
+<p class="question-title">5. What's your favorite way to spend a weekend?</p>
+
+<label class="option">
+<input type="radio" name="Weekend" value="Relaxing" required>
+Staying home and relaxing
+</label>
+
+<label class="option">
+<input type="radio" name="Weekend" value="Friends">
+Going out with friends
+</label>
+
+<label class="option">
+<input type="radio" name="Weekend" value="Traveling">
+Traveling or exploring
+</label>
+
+<label class="option">
+<input type="radio" name="Weekend" value="New experiences">
+Trying something new
+</label>
+</div>
+
+<div class="question">
+<label>6. What's something that makes you genuinely happy?</label>
+<textarea name="Happiness"></textarea>
+</div>
+
+<div class="question">
+<label>7. What are three things you value most in life?</label>
+<textarea name="Values"></textarea>
+</div>
+
+<div class="question">
+<label>8. What's one thing most people don't know about you?</label>
+<textarea name="Unknown fact"></textarea>
+</div>
+
+<div class="question">
+<label>9. What's a goal you're currently working toward?</label>
+<textarea name="Goals"></textarea>
+</div>
+
+<div class="question">
+<label>10. Is there anything else you'd like me to know about you?</label>
+<textarea name="Additional information"></textarea>
+</div>
+
+<button type="submit">Submit Questionnaire ♡</button>
+
+</form>
+
+<div class="footer">
+Thank you for taking the time to answer!
+</div>
+
+</div>
+
+</body>
+</html>
